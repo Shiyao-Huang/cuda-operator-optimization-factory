@@ -1,0 +1,460 @@
+- generic [active] [ref=e1]:
+  - checkbox "AutoDL帮助文档 AutoDL帮助文档" [ref=e2]
+  - checkbox [ref=e3]
+  - link "跳转至" [ref=e5] [cursor=pointer]:
+    - /url: "#_1"
+  - banner [ref=e6]:
+    - navigation [ref=e7]:
+      - link "AutoDL帮助文档" [ref=e8] [cursor=pointer]:
+        - /url: https://www.autodl.com
+        - img "形状结合" [ref=e9]
+      - img [ref=e13]
+      - generic [ref=e16]:
+        - generic [ref=e17]: AutoDL帮助文档
+        - generic [ref=e18]: 简介
+      - img [ref=e20]
+      - dialog [ref=e22]:
+        - search [ref=e23]:
+          - generic [ref=e24]:
+            - textbox "搜索" [ref=e25]
+            - generic [ref=e26]:
+              - img [ref=e27]
+              - img [ref=e29]
+            - navigation "查找" [ref=e31]:
+              - button "清空当前内容" [ref=e32]:
+                - img
+          - generic [ref=e37]: 正在初始化搜索引擎
+  - generic [ref=e38]:
+    - main [ref=e39]:
+      - generic [ref=e40]:
+        - navigation "导航栏" [ref=e44]:
+          - generic [ref=e45]:
+            - link "AutoDL帮助文档" [ref=e46] [cursor=pointer]:
+              - /url: .
+              - img "形状结合" [ref=e47]
+            - text: AutoDL帮助文档
+          - list [ref=e50]:
+            - listitem [ref=e51]:
+              - checkbox [ref=e52]
+              - link "简介" [ref=e53] [cursor=pointer]:
+                - /url: .
+            - listitem [ref=e54]:
+              - link "快速开始" [ref=e55] [cursor=pointer]:
+                - /url: quick_start/
+            - listitem [ref=e56]:
+              - link "视频教程" [ref=e57] [cursor=pointer]:
+                - /url: video/
+            - listitem [ref=e58]:
+              - link "学术资源加速" [ref=e59] [cursor=pointer]:
+                - /url: network_turbo/
+            - listitem [ref=e60]:
+              - checkbox "如何选择GPU 如何选择GPU" [ref=e61]
+              - generic [ref=e62]: 如何选择GPU
+              - navigation "如何选择GPU" [ref=e63]:
+                - generic [ref=e64]: 如何选择GPU
+                - list [ref=e65]:
+                  - listitem [ref=e66]:
+                    - link "GPU选型" [ref=e67] [cursor=pointer]:
+                      - /url: gpu/
+                  - listitem [ref=e68]:
+                    - link "性能实测" [ref=e69] [cursor=pointer]:
+                      - /url: gpu_perf/
+            - listitem [ref=e70]:
+              - checkbox "容器实例 容器实例" [ref=e71]
+              - generic [ref=e72]: 容器实例
+              - navigation "容器实例" [ref=e73]:
+                - generic [ref=e74]: 容器实例
+                - list [ref=e75]:
+                  - listitem [ref=e76]:
+                    - link "概要" [ref=e77] [cursor=pointer]:
+                      - /url: env/
+                  - listitem [ref=e78]:
+                    - link "JupyterLab" [ref=e79] [cursor=pointer]:
+                      - /url: jupyterlab/
+                  - listitem [ref=e80]:
+                    - link "SSH" [ref=e81] [cursor=pointer]:
+                      - /url: ssh/
+                  - listitem [ref=e82]:
+                    - link "升降配置" [ref=e83] [cursor=pointer]:
+                      - /url: update_config/
+                  - listitem [ref=e84]:
+                    - link "转换计费方式" [ref=e85] [cursor=pointer]:
+                      - /url: change_billing_method/
+                  - listitem [ref=e86]:
+                    - link "保存镜像" [ref=e87] [cursor=pointer]:
+                      - /url: save_image/
+                  - listitem [ref=e88]:
+                    - link "重置系统" [ref=e89] [cursor=pointer]:
+                      - /url: reset_instance/
+                  - listitem [ref=e90]:
+                    - link "迁移实例" [ref=e91] [cursor=pointer]:
+                      - /url: migrate_instance/
+                  - listitem [ref=e92]:
+                    - link "迁移实例(同地区)" [ref=e93] [cursor=pointer]:
+                      - /url: migrate_instance_2/
+                  - listitem [ref=e94]:
+                    - link "守护进程(开后台)" [ref=e95] [cursor=pointer]:
+                      - /url: daemon/
+                  - listitem [ref=e96]:
+                    - link "多机多卡并行" [ref=e97] [cursor=pointer]:
+                      - /url: distributed_training/
+                  - listitem [ref=e98]:
+                    - link "远程桌面" [ref=e99] [cursor=pointer]:
+                      - /url: gui/
+            - listitem [ref=e100]:
+              - checkbox "数据 数据" [ref=e101]
+              - generic [ref=e102]: 数据
+              - navigation "数据" [ref=e103]:
+                - generic [ref=e104]: 数据
+                - list [ref=e105]:
+                  - listitem [ref=e106]:
+                    - link "概要" [ref=e107] [cursor=pointer]:
+                      - /url: instance_data/
+                  - listitem [ref=e108]:
+                    - link "公网网盘(强推)" [ref=e109] [cursor=pointer]:
+                      - /url: netdisk/
+                  - listitem [ref=e110]:
+                    - link "上传数据" [ref=e111] [cursor=pointer]:
+                      - /url: scp/
+                  - listitem [ref=e112]:
+                    - link "下载数据" [ref=e113] [cursor=pointer]:
+                      - /url: down/
+                  - listitem [ref=e114]:
+                    - link "本地数据盘" [ref=e115] [cursor=pointer]:
+                      - /url: local_disk/
+                  - listitem [ref=e116]:
+                    - link "公开数据" [ref=e117] [cursor=pointer]:
+                      - /url: public_data/
+                  - listitem [ref=e118]:
+                    - link "文件存储" [ref=e119] [cursor=pointer]:
+                      - /url: fs/
+                  - listitem [ref=e120]:
+                    - link "压缩/解压" [ref=e121] [cursor=pointer]:
+                      - /url: arc/
+            - listitem [ref=e122]:
+              - checkbox "配置环境 配置环境" [ref=e123]
+              - generic [ref=e124]: 配置环境
+              - navigation "配置环境" [ref=e125]:
+                - generic [ref=e126]: 配置环境
+                - list [ref=e127]:
+                  - listitem [ref=e128]:
+                    - link "概要" [ref=e129] [cursor=pointer]:
+                      - /url: base_config/
+                  - listitem [ref=e130]:
+                    - link "依赖安装" [ref=e131] [cursor=pointer]:
+                      - /url: deps/
+                  - listitem [ref=e132]:
+                    - link "镜像" [ref=e133] [cursor=pointer]:
+                      - /url: image/
+                  - listitem [ref=e134]:
+                    - link "Python3.X" [ref=e135] [cursor=pointer]:
+                      - /url: python/
+                  - listitem [ref=e136]:
+                    - link "CUDA/cuDNN" [ref=e137] [cursor=pointer]:
+                      - /url: cuda/
+                  - listitem [ref=e138]:
+                    - link "Miniconda" [ref=e139] [cursor=pointer]:
+                      - /url: miniconda/
+            - listitem [ref=e140]:
+              - checkbox "国产芯片 国产芯片" [ref=e141]
+              - generic [ref=e142]: 国产芯片
+              - navigation "国产芯片" [ref=e143]:
+                - generic [ref=e144]: 国产芯片
+                - list [ref=e145]:
+                  - listitem [ref=e146]:
+                    - link "华为昇腾NPU" [ref=e147] [cursor=pointer]:
+                      - /url: huawei_ascend/
+                  - listitem [ref=e148]:
+                    - link "华为MindIE" [ref=e149] [cursor=pointer]:
+                      - /url: huawei_mindie/
+                  - listitem [ref=e150]:
+                    - link "摩尔线程GPU" [ref=e151] [cursor=pointer]:
+                      - /url: mt_gpu/
+            - listitem [ref=e152]:
+              - checkbox "最佳实践 最佳实践" [ref=e153]
+              - generic [ref=e154]: 最佳实践
+              - navigation "最佳实践" [ref=e155]:
+                - generic [ref=e156]: 最佳实践
+                - list [ref=e157]:
+                  - listitem [ref=e158]:
+                    - link "Linux基础" [ref=e159] [cursor=pointer]:
+                      - /url: linux/
+                  - listitem [ref=e160]:
+                    - link "软件源" [ref=e161] [cursor=pointer]:
+                      - /url: source/
+                  - listitem [ref=e162]:
+                    - link "Github" [ref=e163] [cursor=pointer]:
+                      - /url: git/
+                  - listitem [ref=e164]:
+                    - link "Filezilla" [ref=e165] [cursor=pointer]:
+                      - /url: filezilla/
+                  - listitem [ref=e166]:
+                    - link "XShell" [ref=e167] [cursor=pointer]:
+                      - /url: xshell/
+                  - listitem [ref=e168]:
+                    - link "TensorBoard" [ref=e169] [cursor=pointer]:
+                      - /url: tensorboard/
+                  - listitem [ref=e170]:
+                    - link "VSCode" [ref=e171] [cursor=pointer]:
+                      - /url: vscode/
+                  - listitem [ref=e172]:
+                    - link "PyCharm" [ref=e173] [cursor=pointer]:
+                      - /url: pycharm/
+                  - listitem [ref=e174]:
+                    - link "Gromacs" [ref=e175] [cursor=pointer]:
+                      - /url: gromacs/
+                  - listitem [ref=e176]:
+                    - link "Visdom" [ref=e177] [cursor=pointer]:
+                      - /url: visdom/
+                  - listitem [ref=e178]:
+                    - link "KataGo" [ref=e179] [cursor=pointer]:
+                      - /url: katago/
+                  - listitem [ref=e180]:
+                    - link "RStudio" [ref=e181] [cursor=pointer]:
+                      - /url: rstudio/
+                  - listitem [ref=e182]:
+                    - link "OpenCL" [ref=e183] [cursor=pointer]:
+                      - /url: opencl/
+                  - listitem [ref=e184]:
+                    - link "Vulkan" [ref=e185] [cursor=pointer]:
+                      - /url: vulkan/
+                  - listitem [ref=e186]:
+                    - link "HuggingFace" [ref=e187] [cursor=pointer]:
+                      - /url: huggingface/
+                  - listitem [ref=e188]:
+                    - link "MPI" [ref=e189] [cursor=pointer]:
+                      - /url: mpi/
+                  - listitem [ref=e190]:
+                    - link "SSH隧道" [ref=e191] [cursor=pointer]:
+                      - /url: ssh_proxy/
+                  - listitem [ref=e192]:
+                    - link "计算精度" [ref=e193] [cursor=pointer]:
+                      - /url: precision/
+                  - listitem [ref=e194]:
+                    - link "开放端口" [ref=e195] [cursor=pointer]:
+                      - /url: port/
+                  - listitem [ref=e196]:
+                    - link "微信消息" [ref=e197] [cursor=pointer]:
+                      - /url: msg/
+                  - listitem [ref=e198]:
+                    - link "性能篇" [ref=e199] [cursor=pointer]:
+                      - /url: perf/
+                  - listitem [ref=e200]:
+                    - link "省钱绝招" [ref=e201] [cursor=pointer]:
+                      - /url: save_money/
+                  - listitem [ref=e202]:
+                    - link "暴露多个服务" [ref=e203] [cursor=pointer]:
+                      - /url: proxy_in_instance/
+            - listitem [ref=e204]:
+              - checkbox "企业高级功能 企业高级功能" [ref=e205]
+              - generic [ref=e206]: 企业高级功能
+              - navigation "企业高级功能" [ref=e207]:
+                - generic [ref=e208]: 企业高级功能
+                - list [ref=e209]:
+                  - listitem [ref=e210]:
+                    - link "弹性部署" [ref=e211] [cursor=pointer]:
+                      - /url: elastic_deploy/
+                  - listitem [ref=e212]:
+                    - link "弹性部署最佳实践" [ref=e213] [cursor=pointer]:
+                      - /url: elastic_deploy_practice/
+                  - listitem [ref=e214]:
+                    - link "弹性部署更新日志" [ref=e215] [cursor=pointer]:
+                      - /url: elastic_deploy_update_log/
+                  - listitem [ref=e216]:
+                    - link "性能指标监控" [ref=e217] [cursor=pointer]:
+                      - /url: metric_monitor/
+                  - listitem [ref=e218]:
+                    - link "子账号" [ref=e219] [cursor=pointer]:
+                      - /url: c_user/
+            - listitem [ref=e220]:
+              - link "网络" [ref=e221] [cursor=pointer]:
+                - /url: network/
+            - listitem [ref=e222]:
+              - checkbox "AI服务器 AI服务器" [ref=e223]
+              - generic [ref=e224]: AI服务器
+              - navigation "AI服务器" [ref=e225]:
+                - generic [ref=e226]: AI服务器
+                - list [ref=e227]:
+                  - listitem [ref=e228]:
+                    - link "AI服务器" [ref=e229] [cursor=pointer]:
+                      - /url: ai_server/
+            - listitem [ref=e230]:
+              - checkbox "常见问题 常见问题" [ref=e231]
+              - generic [ref=e232]: 常见问题
+              - navigation "常见问题" [ref=e233]:
+                - generic [ref=e234]: 常见问题
+                - list [ref=e235]:
+                  - listitem [ref=e236]:
+                    - link "系统盘空间不足" [ref=e237] [cursor=pointer]:
+                      - /url: qa1/
+                  - listitem [ref=e238]:
+                    - link "JupyterLab打不开" [ref=e239] [cursor=pointer]:
+                      - /url: qa2/
+                  - listitem [ref=e240]:
+                    - link "不能调用GPU" [ref=e241] [cursor=pointer]:
+                      - /url: qa3/
+                  - listitem [ref=e242]:
+                    - link "显存没有释放" [ref=e243] [cursor=pointer]:
+                      - /url: qa4/
+                  - listitem [ref=e244]:
+                    - link "VSCode远程连接失败" [ref=e245] [cursor=pointer]:
+                      - /url: qa5/
+                  - listitem [ref=e246]:
+                    - link "基于SSH的连接异常" [ref=e247] [cursor=pointer]:
+                      - /url: qa6/
+                  - listitem [ref=e248]:
+                    - link "SD作图内存泄露" [ref=e249] [cursor=pointer]:
+                      - /url: qa7/
+                  - listitem [ref=e250]:
+                    - link "其他" [ref=e251] [cursor=pointer]:
+                      - /url: qa/
+            - listitem [ref=e252]:
+              - checkbox "活动 活动" [ref=e253]
+              - generic [ref=e254]: 活动
+              - navigation "活动" [ref=e255]:
+                - generic [ref=e256]: 活动
+                - list [ref=e257]:
+                  - listitem [ref=e258]:
+                    - link "代金券" [ref=e259] [cursor=pointer]:
+                      - /url: coupon/
+                  - listitem [ref=e260]:
+                    - link "优惠券" [ref=e261] [cursor=pointer]:
+                      - /url: cp/
+                  - listitem [ref=e262]:
+                    - link "炼丹会员" [ref=e263] [cursor=pointer]:
+                      - /url: member/
+                  - listitem [ref=e264]:
+                    - link "学生认证" [ref=e265] [cursor=pointer]:
+                      - /url: student/
+            - listitem [ref=e266]:
+              - link "充值与计费" [ref=e267] [cursor=pointer]:
+                - /url: price/
+            - listitem [ref=e268]:
+              - link "发票" [ref=e269] [cursor=pointer]:
+                - /url: invoice/
+            - listitem [ref=e270]:
+              - checkbox "API文档 API文档" [ref=e271]
+              - generic [ref=e272]: API文档
+              - navigation "API文档" [ref=e273]:
+                - generic [ref=e274]: API文档
+                - list [ref=e275]:
+                  - listitem [ref=e276]:
+                    - link "API文档" [ref=e277] [cursor=pointer]:
+                      - /url: common_api/
+                  - listitem [ref=e278]:
+                    - link "容器实例Pro API" [ref=e279] [cursor=pointer]:
+                      - /url: instance_pro_api/
+                  - listitem [ref=e280]:
+                    - link "弹性部署API" [ref=e281] [cursor=pointer]:
+                      - /url: esd_api_doc/
+            - listitem [ref=e282]:
+              - link "维护与故障" [ref=e283] [cursor=pointer]:
+                - /url: maintenance/
+            - listitem [ref=e284]:
+              - checkbox "服务协议 服务协议" [ref=e285]
+              - generic [ref=e286]: 服务协议
+              - navigation "服务协议" [ref=e287]:
+                - generic [ref=e288]: 服务协议
+                - list [ref=e289]:
+                  - listitem [ref=e290]:
+                    - link "AutoDL服务协议" [ref=e291] [cursor=pointer]:
+                      - /url: agreements/
+                  - listitem [ref=e292]:
+                    - link "网盘服务协议" [ref=e293] [cursor=pointer]:
+                      - /url: nas_agreements/
+                  - listitem [ref=e294]:
+                    - link "实例自定义服务补充协议" [ref=e295] [cursor=pointer]:
+                      - /url: service_agreement/
+                  - listitem [ref=e296]:
+                    - link "实名认证服务协议" [ref=e297] [cursor=pointer]:
+                      - /url: real_name_cert/
+                  - listitem [ref=e298]:
+                    - link "隐私政策" [ref=e299] [cursor=pointer]:
+                      - /url: privacy_policy/
+                  - listitem [ref=e300]:
+                    - link "反挖矿协议" [ref=e301] [cursor=pointer]:
+                      - /url: anti_mining/
+                  - listitem [ref=e302]:
+                    - link "高校先用后付使用须知" [ref=e303] [cursor=pointer]:
+                      - /url: pay_later_agreements/
+        - generic:
+          - generic:
+            - generic:
+              - navigation "目录"
+        - article [ref=e305]:
+          - heading "简介¶" [level=1] [ref=e306]:
+            - text: 简介
+            - link "¶" [ref=e307] [cursor=pointer]:
+              - /url: "#_1"
+          - blockquote [ref=e308]:
+            - paragraph [ref=e309]: "严肃声明: 严禁挖矿，一经发现一律封号"
+          - separator [ref=e310]
+          - paragraph [ref=e311]:
+            - text: 🎉 现在注册即送
+            - code [ref=e312]: 炼丹会员
+            - text: （有效期1个月），
+            - link "认证学生" [ref=e313] [cursor=pointer]:
+              - /url: student/
+            - text: 直接升级炼丹会员，
+            - link "了解会员及认证" [ref=e314] [cursor=pointer]:
+              - /url: member/
+            - text: 🎉
+          - paragraph [ref=e315]:
+            - text: 👉
+            - link "AutoDL" [ref=e316] [cursor=pointer]:
+              - /url: https://www.autodl.com
+            - text: 的目标是为用户提供稳定可靠、价格公道的GPU算力，让GPU不再是您成为数据科学家道路上的拦路石。
+          - paragraph [ref=e317]:
+            - text: 👉 观看官方录制的官方
+            - link "使用视频" [ref=e318] [cursor=pointer]:
+              - /url: video/
+          - paragraph [ref=e319]: 👉必看文档：
+          - list [ref=e320]:
+            - listitem [ref=e321]:
+              - link "快速开始" [ref=e322] [cursor=pointer]:
+                - /url: quick_start/
+            - listitem [ref=e323]:
+              - link "计费说明" [ref=e324] [cursor=pointer]:
+                - /url: price/
+            - listitem [ref=e325]:
+              - link "开具发票" [ref=e326] [cursor=pointer]:
+                - /url: invoice/
+            - listitem [ref=e327]:
+              - link "实例数据保留说明" [ref=e328] [cursor=pointer]:
+                - /url: instance_data/
+            - listitem [ref=e329]:
+              - link "开守护进程" [ref=e330] [cursor=pointer]:
+                - /url: daemon/
+          - paragraph [ref=e331]: 👉常用文档：
+          - list [ref=e332]:
+            - listitem [ref=e333]:
+              - link "如何选择GPU" [ref=e334] [cursor=pointer]:
+                - /url: gpu/
+            - listitem [ref=e335]:
+              - link "上传数据" [ref=e336] [cursor=pointer]:
+                - /url: scp/
+            - listitem [ref=e337]:
+              - link "下载数据" [ref=e338] [cursor=pointer]:
+                - /url: down/
+            - listitem [ref=e339]:
+              - link "配置环境" [ref=e340] [cursor=pointer]:
+                - /url: base_config/
+            - listitem [ref=e341]:
+              - link "公网网盘(强烈推荐)" [ref=e342] [cursor=pointer]:
+                - /url: netdisk/
+            - listitem [ref=e343]:
+              - link "VSCode" [ref=e344] [cursor=pointer]:
+                - /url: vscode/
+            - listitem [ref=e345]:
+              - link "PyCharm" [ref=e346] [cursor=pointer]:
+                - /url: pycharm/
+            - listitem [ref=e347]:
+              - link "炼丹会员" [ref=e348] [cursor=pointer]:
+                - /url: member/
+            - listitem [ref=e349]:
+              - link "学生认证" [ref=e350] [cursor=pointer]:
+                - /url: student/
+          - paragraph [ref=e351]: 扫码添加客服微信，邀您加入用户群不定时发放福利：
+          - paragraph [ref=e352]:
+            - img [ref=e353]
+    - contentinfo

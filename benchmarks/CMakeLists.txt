@@ -1,0 +1,21 @@
+add_executable(cuda_benchmark_smoke benchmark_smoke.cu)
+cuda_case_apply_defaults(cuda_benchmark_smoke)
+
+add_executable(benchmark_gemm benchmark_gemm.cu)
+cuda_case_apply_defaults(benchmark_gemm)
+
+add_executable(benchmark_cublas_baseline benchmark_cublas_baseline.cu)
+cuda_case_apply_defaults(benchmark_cublas_baseline)
+target_link_libraries(benchmark_cublas_baseline PRIVATE CUDA::cublas)
+
+add_executable(benchmark_gemm_wmma benchmark_gemm_wmma.cu)
+cuda_case_apply_defaults(benchmark_gemm_wmma)
+target_link_libraries(benchmark_gemm_wmma PRIVATE CUDA::cublas)
+
+add_executable(benchmark_gemm_level3 benchmark_gemm_level3.cu)
+cuda_case_apply_defaults(benchmark_gemm_level3)
+target_link_libraries(benchmark_gemm_level3 PRIVATE CUDA::cublas)
+
+add_executable(benchmark_gemm_level4 benchmark_gemm_level4.cu)
+cuda_case_apply_defaults(benchmark_gemm_level4)
+target_link_libraries(benchmark_gemm_level4 PRIVATE CUDA::cublas)

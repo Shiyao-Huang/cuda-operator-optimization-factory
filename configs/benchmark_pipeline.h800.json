@@ -1,0 +1,51 @@
+{
+  "name": "h800-benchmark-pipeline",
+  "project_root": ".",
+  "target_device": "H800",
+  "remote": {
+    "host": "connect.westb.seetacloud.com",
+    "user": "root",
+    "port": 47264,
+    "remote_workdir": "/home/ubuntu/work/cudaCase"
+  },
+  "sync": [
+    {
+      "local_path": "src/search/benchmark_pipeline.py",
+      "remote_path": "/home/ubuntu/work/cudaCase/src/search/benchmark_pipeline.py"
+    }
+  ],
+  "build": {
+    "build_dir": "build",
+    "build_type": "Release",
+    "cmake_configure_args": [
+      "-DCUDA_CASE_CUDA_ARCHITECTURES=90",
+      "-DCUDA_CASE_BUILD_BENCHMARKS=ON"
+    ],
+    "targets": [
+      "benchmark_gemm",
+      "benchmark_gemm_wmma",
+      "benchmark_gemm_level3"
+    ]
+  },
+  "benchmarks": [
+    {
+      "name": "benchmark_gemm_wmma",
+      "executable": "./build/benchmarks/benchmark_gemm_wmma",
+      "args": [
+        "--json"
+      ],
+      "timeout_sec": 900,
+      "tags": {
+        "kernel_family": "gemm",
+        "precision": "bf16"
+      }
+    }
+  ],
+  "storage": {
+    "json_dir": "artifacts/benchmark_runs",
+    "sqlite_path": "artifacts/benchmark_runs/results.sqlite"
+  },
+  "metadata": {
+    "authoring_style": "karpathy-autoresearch-loop"
+  }
+}

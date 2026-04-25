@@ -1,0 +1,744 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - text: DeepSeek V4 API已上线
+      - link "大模型广场" [ref=e5] [cursor=pointer]:
+        - /url: https://autodl.art/large-model/market
+    - generic [ref=e6]:
+      - img "logo" [ref=e8] [cursor=pointer]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11] [cursor=pointer]: 算力市场
+          - generic [ref=e12] [cursor=pointer]: AI应用
+          - generic [ref=e13] [cursor=pointer]: AI服务器
+          - generic [ref=e14] [cursor=pointer]: 私有云
+          - generic [ref=e15] [cursor=pointer]: 帮助文档
+          - generic [ref=e16] [cursor=pointer]:
+            - text: 更多
+            - generic [ref=e17]: 
+        - generic [ref=e18]: 控制台
+      - generic [ref=e20] [cursor=pointer]:
+        - text: 炼丹师8272
+        - generic [ref=e21]: 
+    - generic [ref=e22]:
+      - generic [ref=e23] [cursor=pointer]: 领优惠券
+      - generic [ref=e25]:
+        - generic [ref=e27]: 
+        - generic [ref=e29]: 
+        - generic [ref=e31]: 
+      - text: 
+    - generic [ref=e32]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e37]: 
+            - generic [ref=e38]: 严禁使用WebUI等算法生成违禁图片、严禁挖矿，一经发现立即封号！
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - generic [ref=e42]: "计费方式:"
+              - radiogroup [ref=e43]:
+                - radio "按量计费" [checked] [ref=e44]:
+                  - radio "按量计费" [checked] [ref=e45]
+                  - generic [ref=e46] [cursor=pointer]: 按量计费
+                - radio "包日" [ref=e47]:
+                  - radio "包日" [ref=e48]
+                  - generic [ref=e49] [cursor=pointer]: 包日
+                - radio "包周" [ref=e50]:
+                  - radio "包周" [ref=e51]
+                  - generic [ref=e52] [cursor=pointer]: 包周
+                - radio "包月" [ref=e53]:
+                  - radio "包月" [ref=e54]
+                  - generic [ref=e55] [cursor=pointer]: 包月
+            - generic [ref=e56]:
+              - generic [ref=e57]: "选择地区:"
+              - radiogroup [ref=e58]:
+                - radio "西北B区" [checked] [ref=e59]:
+                  - radio "西北B区" [checked] [ref=e60]
+                  - generic [ref=e61] [cursor=pointer]: 西北B区
+                - radio "北京B区" [ref=e62]:
+                  - radio "北京B区" [ref=e63]
+                  - generic [ref=e64] [cursor=pointer]: 北京B区
+                - radio "重庆A区" [ref=e65]:
+                  - radio "重庆A区" [ref=e66]
+                  - generic [ref=e67] [cursor=pointer]: 重庆A区
+                - radio "内蒙B区" [ref=e68]:
+                  - radio "内蒙B区" [ref=e69]
+                  - generic [ref=e70] [cursor=pointer]: 内蒙B区
+                - radio "北京A区" [ref=e71]:
+                  - radio "北京A区" [ref=e72]
+                  - generic [ref=e73] [cursor=pointer]: 北京A区
+                - radio "佛山区" [ref=e74]:
+                  - radio "佛山区" [ref=e75]
+                  - generic [ref=e76] [cursor=pointer]: 佛山区
+            - radiogroup [ref=e78]:
+              - radio "V100专区" [ref=e79]:
+                - radio "V100专区" [ref=e80]
+                - generic [ref=e81] [cursor=pointer]: V100专区
+              - radio "A800专区" [ref=e82]:
+                - radio "A800专区" [ref=e83]
+                - generic [ref=e84] [cursor=pointer]: A800专区
+              - radio "摩尔线程专区" [ref=e85]:
+                - radio "摩尔线程专区" [ref=e86]
+                - generic [ref=e87] [cursor=pointer]: 摩尔线程专区
+              - radio "华为昇腾专区" [ref=e88]:
+                - radio "华为昇腾专区" [ref=e89]
+                - generic [ref=e90] [cursor=pointer]: 华为昇腾专区
+              - radio "L20专区" [ref=e91]:
+                - radio "L20专区" [ref=e92]
+                - generic [ref=e93] [cursor=pointer]: L20专区
+            - generic [ref=e94]:
+              - generic [ref=e95]: "GPU型号:"
+              - generic [ref=e96]:
+                - generic [ref=e98] [cursor=pointer]:
+                  - generic [ref=e99]:
+                    - checkbox "全部"
+                  - generic [ref=e101]: 全部
+                - group "checkbox-group":
+                  - generic [ref=e102] [cursor=pointer]:
+                    - generic [ref=e103]:
+                      - checkbox "RTX 5090 (182/1752)"
+                    - generic [ref=e105]: RTX 5090 (182/1752)
+                  - generic [ref=e106] [cursor=pointer]:
+                    - generic [ref=e107]:
+                      - checkbox "RTX PRO 6000 (370/1580)"
+                    - generic [ref=e109]: RTX PRO 6000 (370/1580)
+                  - generic [ref=e110] [cursor=pointer]:
+                    - generic [ref=e111]:
+                      - checkbox "vGPU-32GB (340/1840)"
+                    - generic [ref=e113]: vGPU-32GB (340/1840)
+                  - generic [ref=e114] [cursor=pointer]:
+                    - generic [ref=e115]:
+                      - checkbox "vGPU-48GB (103/822)"
+                    - generic [ref=e117]: vGPU-48GB (103/822)
+                  - generic [ref=e118] [cursor=pointer]:
+                    - generic [ref=e119]:
+                      - checkbox "H800 (1/96)"
+                    - generic [ref=e121]: H800 (1/96)
+                  - generic [ref=e122] [cursor=pointer]:
+                    - generic [ref=e123]:
+                      - checkbox "RTX 4090D (0/1160)"
+                    - generic [ref=e125]: RTX 4090D (0/1160)
+                  - generic [ref=e126] [cursor=pointer]:
+                    - generic [ref=e127]:
+                      - checkbox "RTX 4090 (0/1876)"
+                    - generic [ref=e129]: RTX 4090 (0/1876)
+                  - generic [ref=e130] [cursor=pointer]:
+                    - generic [ref=e131]:
+                      - checkbox "RTX 3090 (0/222)"
+                    - generic [ref=e133]: RTX 3090 (0/222)
+                  - generic [ref=e134] [cursor=pointer]:
+                    - generic [ref=e135]:
+                      - checkbox "RTX 3080x2 (0/348)"
+                    - generic [ref=e137]: RTX 3080x2 (0/348)
+                  - generic [ref=e138] [cursor=pointer]:
+                    - generic [ref=e139]:
+                      - checkbox "RTX 3080 Ti (1/376)"
+                    - generic [ref=e141]: RTX 3080 Ti (1/376)
+                  - generic [ref=e142] [cursor=pointer]:
+                    - generic [ref=e143]:
+                      - checkbox "RTX A4000 (7/24)"
+                    - generic [ref=e145]: RTX A4000 (7/24)
+                  - generic [ref=e146] [cursor=pointer]:
+                    - generic [ref=e147]:
+                      - checkbox "RTX 3060 (0/32)"
+                    - generic [ref=e149]: RTX 3060 (0/32)
+                  - generic [ref=e150] [cursor=pointer]:
+                    - generic [ref=e151]:
+                      - checkbox "GTX 1080 Ti (0/14)"
+                    - generic [ref=e153]: GTX 1080 Ti (0/14)
+                  - generic [ref=e154] [cursor=pointer]:
+                    - generic [ref=e155]:
+                      - checkbox "CPU (0/328)"
+                    - generic [ref=e157]: CPU (0/328)
+                  - generic [ref=e158] [cursor=pointer]:
+                    - generic [ref=e159]:
+                      - checkbox "CPU-close-HT (0/6)"
+                    - generic [ref=e161]: CPU-close-HT (0/6)
+                  - generic [ref=e162] [cursor=pointer]:
+                    - generic [ref=e163]:
+                      - checkbox "vGPU-48GB-350W (28/152)"
+                    - generic [ref=e165]: vGPU-48GB-350W (28/152)
+            - generic [ref=e166]:
+              - generic [ref=e167]: "GPU数量:"
+              - radiogroup [ref=e168]:
+                - radio "1" [checked] [ref=e169]:
+                  - radio "1" [checked] [ref=e170]
+                  - generic [ref=e171] [cursor=pointer]: "1"
+                - radio "2" [ref=e172]:
+                  - radio "2" [ref=e173]
+                  - generic [ref=e174] [cursor=pointer]: "2"
+                - radio "3" [ref=e175]:
+                  - radio "3" [ref=e176]
+                  - generic [ref=e177] [cursor=pointer]: "3"
+                - radio "4" [ref=e178]:
+                  - radio "4" [ref=e179]
+                  - generic [ref=e180] [cursor=pointer]: "4"
+                - radio "5" [ref=e181]:
+                  - radio "5" [ref=e182]
+                  - generic [ref=e183] [cursor=pointer]: "5"
+                - radio "6" [ref=e184]:
+                  - radio "6" [ref=e185]
+                  - generic [ref=e186] [cursor=pointer]: "6"
+                - radio "7" [ref=e187]:
+                  - radio "7" [ref=e188]
+                  - generic [ref=e189] [cursor=pointer]: "7"
+                - radio "8" [ref=e190]:
+                  - radio "8" [ref=e191]
+                  - generic [ref=e192] [cursor=pointer]: "8"
+                - radio "10" [ref=e193]:
+                  - radio "10" [ref=e194]
+                  - generic [ref=e195] [cursor=pointer]: "10"
+                - radio "12" [ref=e196]:
+                  - radio "12" [ref=e197]
+                  - generic [ref=e198] [cursor=pointer]: "12"
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - generic [ref=e202]:
+                - generic [ref=e203]:
+                  - generic [ref=e204]:
+                    - generic [ref=e205]: 西北B区 / C13机vsctwych9k
+                    - generic [ref=e206]: 可租用至：2027-02-01
+                  - generic [ref=e207]:
+                    - generic [ref=e208]: RTX 5090 / 32 GB
+                    - generic [ref=e209]:
+                      - text: 空闲/总量
+                      - generic [ref=e210]: "1"
+                      - text: / 8
+                - generic [ref=e212]:
+                  - generic [ref=e213]: 
+                  - generic [ref=e214]: 缓存优化
+              - generic [ref=e215]:
+                - generic [ref=e216]:
+                  - generic [ref=e217]:
+                    - generic [ref=e218]: 每GPU分配
+                    - list [ref=e219]:
+                      - listitem [ref=e220]:
+                        - generic [ref=e221]: "CPU:"
+                        - generic [ref=e222]: 25 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e223]:
+                        - generic [ref=e224]: "内存:"
+                        - generic [ref=e225]: 90 GB
+                  - generic [ref=e226]:
+                    - generic [ref=e227]: 硬盘
+                    - list [ref=e228]:
+                      - listitem [ref=e229]:
+                        - generic [ref=e230]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e231]:
+                        - generic [ref=e232]: "数据盘:"
+                        - text: 50 GB ，可扩容 5535 GB
+                  - generic [ref=e233]:
+                    - generic [ref=e234]: 其它
+                    - list [ref=e235]:
+                      - listitem [ref=e236]:
+                        - generic [ref=e237]: "GPU驱动:"
+                        - text: 580.105.08
+                      - listitem [ref=e238]:
+                        - generic [ref=e239]: "CUDA版本:"
+                        - generic [ref=e240]:
+                          - text: ≤ 13.0
+                          - generic [ref=e241]: 
+                - generic [ref=e242]:
+                  - generic [ref=e243]:
+                    - text: ￥2.39/时
+                    - generic [ref=e244]: ￥3.03/时
+                    - generic [ref=e245]: 7.9折
+                  - generic [ref=e246]: 会员最低享7.9折 ￥2.39/时
+                  - button "1卡可租" [ref=e248] [cursor=pointer]:
+                    - generic [ref=e249]: 1卡可租
+            - generic [ref=e250]:
+              - generic [ref=e253]:
+                - generic [ref=e254]:
+                  - generic [ref=e255]: 西北B区 / 973机f3c348b58e
+                  - generic [ref=e256]: 可租用至：2027-01-01
+                - generic [ref=e257]:
+                  - generic [ref=e258]: RTX PRO 6000 / 96 GB
+                  - generic [ref=e259]:
+                    - text: 空闲/总量
+                    - generic [ref=e260]: "1"
+                    - text: / 9
+              - generic [ref=e261]:
+                - generic [ref=e262]:
+                  - generic [ref=e263]:
+                    - generic [ref=e264]: 每GPU分配
+                    - list [ref=e265]:
+                      - listitem [ref=e266]:
+                        - generic [ref=e267]: "CPU:"
+                        - generic [ref=e268]: 22 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e269]:
+                        - generic [ref=e270]: "内存:"
+                        - generic [ref=e271]: 110 GB
+                  - generic [ref=e272]:
+                    - generic [ref=e273]: 硬盘
+                    - list [ref=e274]:
+                      - listitem [ref=e275]:
+                        - generic [ref=e276]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e277]:
+                        - generic [ref=e278]: "数据盘:"
+                        - text: 50 GB ，可扩容 40 GB
+                  - generic [ref=e279]:
+                    - generic [ref=e280]: 其它
+                    - list [ref=e281]:
+                      - listitem [ref=e282]:
+                        - generic [ref=e283]: "GPU驱动:"
+                        - text: 580.82.09
+                      - listitem [ref=e284]:
+                        - generic [ref=e285]: "CUDA版本:"
+                        - generic [ref=e286]:
+                          - text: ≤ 13.0
+                          - generic [ref=e287]: 
+                - generic [ref=e288]:
+                  - generic [ref=e289]:
+                    - text: ￥5.98/时
+                    - generic [ref=e290]: ￥7.97/时
+                    - generic [ref=e291]: 7.5折
+                  - generic [ref=e292]: 会员最低享7.5折 ￥5.98/时
+                  - button "1卡可租" [ref=e294] [cursor=pointer]:
+                    - generic [ref=e295]: 1卡可租
+            - generic [ref=e296]:
+              - generic [ref=e299]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]: 西北B区 / 980机1b724baaf3
+                  - generic [ref=e302]: 可租用至：2027-01-01
+                - generic [ref=e303]:
+                  - generic [ref=e304]: RTX 5090 / 32 GB
+                  - generic [ref=e305]:
+                    - text: 空闲/总量
+                    - generic [ref=e306]: "1"
+                    - text: / 8
+              - generic [ref=e307]:
+                - generic [ref=e308]:
+                  - generic [ref=e309]:
+                    - generic [ref=e310]: 每GPU分配
+                    - list [ref=e311]:
+                      - listitem [ref=e312]:
+                        - generic [ref=e313]: "CPU:"
+                        - generic [ref=e314]: 25 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e315]:
+                        - generic [ref=e316]: "内存:"
+                        - generic [ref=e317]: 90 GB
+                  - generic [ref=e318]:
+                    - generic [ref=e319]: 硬盘
+                    - list [ref=e320]:
+                      - listitem [ref=e321]:
+                        - generic [ref=e322]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e323]:
+                        - generic [ref=e324]: "数据盘:"
+                        - text: 50 GB ，可扩容 6023 GB
+                  - generic [ref=e325]:
+                    - generic [ref=e326]: 其它
+                    - list [ref=e327]:
+                      - listitem [ref=e328]:
+                        - generic [ref=e329]: "GPU驱动:"
+                        - text: 580.76.05
+                      - listitem [ref=e330]:
+                        - generic [ref=e331]: "CUDA版本:"
+                        - generic [ref=e332]:
+                          - text: ≤ 13.0
+                          - generic [ref=e333]: 
+                - generic [ref=e334]:
+                  - generic [ref=e335]:
+                    - text: ￥2.78/时
+                    - generic [ref=e336]: ￥2.93/时
+                    - generic [ref=e337]: 9.5折
+                  - generic [ref=e338]: 会员最低享9.5折 ￥2.78/时
+                  - button "1卡可租" [ref=e340] [cursor=pointer]:
+                    - generic [ref=e341]: 1卡可租
+            - generic [ref=e342]:
+              - generic [ref=e345]:
+                - generic [ref=e346]:
+                  - generic [ref=e347]: 西北B区 / 938机ae8b44827a
+                  - generic [ref=e348]: 可租用至：2027-01-01
+                - generic [ref=e349]:
+                  - generic [ref=e350]: RTX 5090 / 32 GB
+                  - generic [ref=e351]:
+                    - text: 空闲/总量
+                    - generic [ref=e352]: "1"
+                    - text: / 8
+              - generic [ref=e353]:
+                - generic [ref=e354]:
+                  - generic [ref=e355]:
+                    - generic [ref=e356]: 每GPU分配
+                    - list [ref=e357]:
+                      - listitem [ref=e358]:
+                        - generic [ref=e359]: "CPU:"
+                        - generic [ref=e360]: 25 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e361]:
+                        - generic [ref=e362]: "内存:"
+                        - generic [ref=e363]: 90 GB
+                  - generic [ref=e364]:
+                    - generic [ref=e365]: 硬盘
+                    - list [ref=e366]:
+                      - listitem [ref=e367]:
+                        - generic [ref=e368]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e369]:
+                        - generic [ref=e370]: "数据盘:"
+                        - text: 50 GB ，可扩容 4292 GB
+                  - generic [ref=e371]:
+                    - generic [ref=e372]: 其它
+                    - list [ref=e373]:
+                      - listitem [ref=e374]:
+                        - generic [ref=e375]: "GPU驱动:"
+                        - text: 580.76.05
+                      - listitem [ref=e376]:
+                        - generic [ref=e377]: "CUDA版本:"
+                        - generic [ref=e378]:
+                          - text: ≤ 13.0
+                          - generic [ref=e379]: 
+                - generic [ref=e380]:
+                  - generic [ref=e381]:
+                    - text: ￥2.78/时
+                    - generic [ref=e382]: ￥2.93/时
+                    - generic [ref=e383]: 9.5折
+                  - generic [ref=e384]: 会员最低享9.5折 ￥2.78/时
+                  - button "1卡可租" [ref=e386] [cursor=pointer]:
+                    - generic [ref=e387]: 1卡可租
+            - generic [ref=e388]:
+              - generic [ref=e390]:
+                - generic [ref=e391]:
+                  - generic [ref=e392]:
+                    - generic [ref=e393]: 西北B区 / A24机ebc6489f38
+                    - generic [ref=e394]: 可租用至：2026-10-01
+                  - generic [ref=e395]:
+                    - generic [ref=e396]: H800 / 80 GB
+                    - generic [ref=e397]:
+                      - text: 空闲/总量
+                      - generic [ref=e398]: "1"
+                      - text: / 8
+                - generic [ref=e400]:
+                  - generic [ref=e401]: 
+                  - generic [ref=e402]: 缓存优化
+              - generic [ref=e403]:
+                - generic [ref=e404]:
+                  - generic [ref=e405]:
+                    - generic [ref=e406]: 每GPU分配
+                    - list [ref=e407]:
+                      - listitem [ref=e408]:
+                        - generic [ref=e409]: "CPU:"
+                        - generic [ref=e410]: 20 核，Xeon(R) Platinum 8458P
+                      - listitem [ref=e411]:
+                        - generic [ref=e412]: "内存:"
+                        - generic [ref=e413]: 120 GB
+                  - generic [ref=e414]:
+                    - generic [ref=e415]: 硬盘
+                    - list [ref=e416]:
+                      - listitem [ref=e417]:
+                        - generic [ref=e418]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e419]:
+                        - generic [ref=e420]: "数据盘:"
+                        - text: 50 GB ，可扩容 313 GB
+                  - generic [ref=e421]:
+                    - generic [ref=e422]: 其它
+                    - list [ref=e423]:
+                      - listitem [ref=e424]:
+                        - generic [ref=e425]: "GPU驱动:"
+                        - text: 580.82.07
+                      - listitem [ref=e426]:
+                        - generic [ref=e427]: "CUDA版本:"
+                        - generic [ref=e428]:
+                          - text: ≤ 13.0
+                          - generic [ref=e429]: 
+                - generic [ref=e430]:
+                  - generic [ref=e431]:
+                    - text: ￥8.88/时
+                    - generic [ref=e432]: ￥9.35/时
+                    - generic [ref=e433]: 9.5折
+                  - generic [ref=e434]: 会员最低享9.5折 ￥8.88/时
+                  - button "1卡可租" [ref=e436] [cursor=pointer]:
+                    - generic [ref=e437]: 1卡可租
+            - generic [ref=e438]:
+              - generic [ref=e441]:
+                - generic [ref=e442]:
+                  - generic [ref=e443]: 西北B区 / 972机6440418da2
+                  - generic [ref=e444]: 可租用至：2027-01-01
+                - generic [ref=e445]:
+                  - generic [ref=e446]: RTX PRO 6000 / 96 GB
+                  - generic [ref=e447]:
+                    - text: 空闲/总量
+                    - generic [ref=e448]: "1"
+                    - text: / 9
+              - generic [ref=e449]:
+                - generic [ref=e450]:
+                  - generic [ref=e451]:
+                    - generic [ref=e452]: 每GPU分配
+                    - list [ref=e453]:
+                      - listitem [ref=e454]:
+                        - generic [ref=e455]: "CPU:"
+                        - generic [ref=e456]: 22 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e457]:
+                        - generic [ref=e458]: "内存:"
+                        - generic [ref=e459]: 110 GB
+                  - generic [ref=e460]:
+                    - generic [ref=e461]: 硬盘
+                    - list [ref=e462]:
+                      - listitem [ref=e463]:
+                        - generic [ref=e464]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e465]:
+                        - generic [ref=e466]: "数据盘:"
+                        - text: 50 GB ，可扩容 4228 GB
+                  - generic [ref=e467]:
+                    - generic [ref=e468]: 其它
+                    - list [ref=e469]:
+                      - listitem [ref=e470]:
+                        - generic [ref=e471]: "GPU驱动:"
+                        - text: 580.82.09
+                      - listitem [ref=e472]:
+                        - generic [ref=e473]: "CUDA版本:"
+                        - generic [ref=e474]:
+                          - text: ≤ 13.0
+                          - generic [ref=e475]: 
+                - generic [ref=e476]:
+                  - generic [ref=e477]:
+                    - text: ￥5.98/时
+                    - generic [ref=e478]: ￥7.97/时
+                    - generic [ref=e479]: 7.5折
+                  - generic [ref=e480]: 会员最低享7.5折 ￥5.98/时
+                  - button "1卡可租" [ref=e482] [cursor=pointer]:
+                    - generic [ref=e483]: 1卡可租
+            - generic [ref=e484]:
+              - generic [ref=e487]:
+                - generic [ref=e488]:
+                  - generic [ref=e489]: 西北B区 / 010机8b6249ba3c
+                  - generic [ref=e490]: 可租用至：2027-01-01
+                - generic [ref=e491]:
+                  - generic [ref=e492]: RTX 5090 / 32 GB
+                  - generic [ref=e493]:
+                    - text: 空闲/总量
+                    - generic [ref=e494]: "1"
+                    - text: / 8
+              - generic [ref=e495]:
+                - generic [ref=e496]:
+                  - generic [ref=e497]:
+                    - generic [ref=e498]: 每GPU分配
+                    - list [ref=e499]:
+                      - listitem [ref=e500]:
+                        - generic [ref=e501]: "CPU:"
+                        - generic [ref=e502]: 25 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e503]:
+                        - generic [ref=e504]: "内存:"
+                        - generic [ref=e505]: 90 GB
+                  - generic [ref=e506]:
+                    - generic [ref=e507]: 硬盘
+                    - list [ref=e508]:
+                      - listitem [ref=e509]:
+                        - generic [ref=e510]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e511]:
+                        - generic [ref=e512]: "数据盘:"
+                        - text: 50 GB ，可扩容 5180 GB
+                  - generic [ref=e513]:
+                    - generic [ref=e514]: 其它
+                    - list [ref=e515]:
+                      - listitem [ref=e516]:
+                        - generic [ref=e517]: "GPU驱动:"
+                        - text: 580.76.05
+                      - listitem [ref=e518]:
+                        - generic [ref=e519]: "CUDA版本:"
+                        - generic [ref=e520]:
+                          - text: ≤ 13.0
+                          - generic [ref=e521]: 
+                - generic [ref=e522]:
+                  - generic [ref=e523]:
+                    - text: ￥2.78/时
+                    - generic [ref=e524]: ￥2.93/时
+                    - generic [ref=e525]: 9.5折
+                  - generic [ref=e526]: 会员最低享9.5折 ￥2.78/时
+                  - button "1卡可租" [ref=e528] [cursor=pointer]:
+                    - generic [ref=e529]: 1卡可租
+            - generic [ref=e530]:
+              - generic [ref=e532]:
+                - generic [ref=e533]:
+                  - generic [ref=e534]:
+                    - generic [ref=e535]: 西北B区 / A10机e4fc40aca7
+                    - generic [ref=e536]: 可租用至：2027-01-01
+                  - generic [ref=e537]:
+                    - generic [ref=e538]: RTX PRO 6000 / 96 GB
+                    - generic [ref=e539]:
+                      - text: 空闲/总量
+                      - generic [ref=e540]: "1"
+                      - text: / 9
+                - generic [ref=e542]:
+                  - generic [ref=e543]: 
+                  - generic [ref=e544]: 缓存优化
+              - generic [ref=e545]:
+                - generic [ref=e546]:
+                  - generic [ref=e547]:
+                    - generic [ref=e548]: 每GPU分配
+                    - list [ref=e549]:
+                      - listitem [ref=e550]:
+                        - generic [ref=e551]: "CPU:"
+                        - generic [ref=e552]: 22 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e553]:
+                        - generic [ref=e554]: "内存:"
+                        - generic [ref=e555]: 110 GB
+                  - generic [ref=e556]:
+                    - generic [ref=e557]: 硬盘
+                    - list [ref=e558]:
+                      - listitem [ref=e559]:
+                        - generic [ref=e560]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e561]:
+                        - generic [ref=e562]: "数据盘:"
+                        - text: 50 GB ，可扩容 2075 GB
+                  - generic [ref=e563]:
+                    - generic [ref=e564]: 其它
+                    - list [ref=e565]:
+                      - listitem [ref=e566]:
+                        - generic [ref=e567]: "GPU驱动:"
+                        - text: 580.95.05
+                      - listitem [ref=e568]:
+                        - generic [ref=e569]: "CUDA版本:"
+                        - generic [ref=e570]:
+                          - text: ≤ 13.0
+                          - generic [ref=e571]: 
+                - generic [ref=e572]:
+                  - generic [ref=e573]:
+                    - text: ￥5.98/时
+                    - generic [ref=e574]: ￥7.97/时
+                    - generic [ref=e575]: 7.5折
+                  - generic [ref=e576]: 会员最低享7.5折 ￥5.98/时
+                  - button "1卡可租" [ref=e578] [cursor=pointer]:
+                    - generic [ref=e579]: 1卡可租
+            - generic [ref=e580]:
+              - generic [ref=e583]:
+                - generic [ref=e584]:
+                  - generic [ref=e585]: 西北B区 / 978机5285418ef9
+                  - generic [ref=e586]: 可租用至：2027-01-01
+                - generic [ref=e587]:
+                  - generic [ref=e588]: RTX 5090 / 32 GB
+                  - generic [ref=e589]:
+                    - text: 空闲/总量
+                    - generic [ref=e590]: "1"
+                    - text: / 8
+              - generic [ref=e591]:
+                - generic [ref=e592]:
+                  - generic [ref=e593]:
+                    - generic [ref=e594]: 每GPU分配
+                    - list [ref=e595]:
+                      - listitem [ref=e596]:
+                        - generic [ref=e597]: "CPU:"
+                        - generic [ref=e598]: 25 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e599]:
+                        - generic [ref=e600]: "内存:"
+                        - generic [ref=e601]: 90 GB
+                  - generic [ref=e602]:
+                    - generic [ref=e603]: 硬盘
+                    - list [ref=e604]:
+                      - listitem [ref=e605]:
+                        - generic [ref=e606]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e607]:
+                        - generic [ref=e608]: "数据盘:"
+                        - text: 50 GB ，可扩容 6529 GB
+                  - generic [ref=e609]:
+                    - generic [ref=e610]: 其它
+                    - list [ref=e611]:
+                      - listitem [ref=e612]:
+                        - generic [ref=e613]: "GPU驱动:"
+                        - text: 580.105.08
+                      - listitem [ref=e614]:
+                        - generic [ref=e615]: "CUDA版本:"
+                        - generic [ref=e616]:
+                          - text: ≤ 13.0
+                          - generic [ref=e617]: 
+                - generic [ref=e618]:
+                  - generic [ref=e619]:
+                    - text: ￥2.78/时
+                    - generic [ref=e620]: ￥2.93/时
+                    - generic [ref=e621]: 9.5折
+                  - generic [ref=e622]: 会员最低享9.5折 ￥2.78/时
+                  - button "1卡可租" [ref=e624] [cursor=pointer]:
+                    - generic [ref=e625]: 1卡可租
+            - generic [ref=e626]:
+              - generic [ref=e628]:
+                - generic [ref=e629]:
+                  - generic [ref=e630]:
+                    - generic [ref=e631]: 西北B区 / B77机qfvfnhqyna
+                    - generic [ref=e632]: 可租用至：2027-02-01
+                  - generic [ref=e633]:
+                    - generic [ref=e634]: RTX 5090 / 32 GB
+                    - generic [ref=e635]:
+                      - text: 空闲/总量
+                      - generic [ref=e636]: "1"
+                      - text: / 8
+                - generic [ref=e638]:
+                  - generic [ref=e639]: 
+                  - generic [ref=e640]: 缓存优化
+              - generic [ref=e641]:
+                - generic [ref=e642]:
+                  - generic [ref=e643]:
+                    - generic [ref=e644]: 每GPU分配
+                    - list [ref=e645]:
+                      - listitem [ref=e646]:
+                        - generic [ref=e647]: "CPU:"
+                        - generic [ref=e648]: 25 核，Xeon(R) Platinum 8470Q
+                      - listitem [ref=e649]:
+                        - generic [ref=e650]: "内存:"
+                        - generic [ref=e651]: 90 GB
+                  - generic [ref=e652]:
+                    - generic [ref=e653]: 硬盘
+                    - list [ref=e654]:
+                      - listitem [ref=e655]:
+                        - generic [ref=e656]: "系统盘:"
+                        - text: 30 GB
+                      - listitem [ref=e657]:
+                        - generic [ref=e658]: "数据盘:"
+                        - text: 50 GB ，可扩容 5700 GB
+                  - generic [ref=e659]:
+                    - generic [ref=e660]: 其它
+                    - list [ref=e661]:
+                      - listitem [ref=e662]:
+                        - generic [ref=e663]: "GPU驱动:"
+                        - text: 580.105.08
+                      - listitem [ref=e664]:
+                        - generic [ref=e665]: "CUDA版本:"
+                        - generic [ref=e666]:
+                          - text: ≤ 13.0
+                          - generic [ref=e667]: 
+                - generic [ref=e668]:
+                  - generic [ref=e669]:
+                    - text: ￥2.78/时
+                    - generic [ref=e670]: ￥2.93/时
+                    - generic [ref=e671]: 9.5折
+                  - generic [ref=e672]: 会员最低享9.5折 ￥2.78/时
+                  - button "1卡可租" [ref=e674] [cursor=pointer]:
+                    - generic [ref=e675]: 1卡可租
+        - generic "pagination" [ref=e677]:
+          - generic [ref=e678]: 共 1243 条
+          - button "" [disabled] [ref=e679]:
+            - generic [ref=e680]: 
+          - list [ref=e681]:
+            - listitem [ref=e682]: "1"
+            - listitem [ref=e683] [cursor=pointer]: "2"
+            - listitem [ref=e684] [cursor=pointer]: "3"
+            - listitem [ref=e685] [cursor=pointer]: "4"
+            - listitem [ref=e686] [cursor=pointer]: "5"
+            - listitem [ref=e687] [cursor=pointer]: "6"
+            - listitem [ref=e688] [cursor=pointer]: 
+            - listitem [ref=e689] [cursor=pointer]: "125"
+          - button "" [ref=e690] [cursor=pointer]:
+            - generic [ref=e691]: 
+          - generic [ref=e695]:
+            - textbox "请选择" [ref=e696] [cursor=pointer]: 10条/页
+            - generic [ref=e698] [cursor=pointer]: 
+          - generic [ref=e699]:
+            - text: 前往
+            - spinbutton [ref=e701]: "1"
+            - text: 页
+      - generic [ref=e703]:
+        - text: ©2021-2026 视拓云（南京）科技有限公司
+        - link "苏ICP备2023014093号-2" [ref=e704] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/
+  - link:
+    - /url: /docs/
+  - link:
+    - /url: /home
+  - link:
+    - /url: /register
+  - link:
+    - /url: /login

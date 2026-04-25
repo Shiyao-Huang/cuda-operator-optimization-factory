@@ -1,0 +1,17 @@
+add_executable(hello_cuda hello_cuda.cu)
+cuda_case_apply_defaults(hello_cuda)
+
+add_executable(gemm_optimization_suite kernels/gemm/gemm_optimized.cu)
+cuda_case_apply_defaults(gemm_optimization_suite)
+
+add_executable(attention_kernel kernels/attention_kernel.cu)
+cuda_case_apply_defaults(attention_kernel)
+
+add_executable(fp8_quantize kernels/fp8_quantize.cu)
+cuda_case_apply_defaults(fp8_quantize)
+
+add_executable(kernel_fusion kernels/kernel_fusion.cu)
+cuda_case_apply_defaults(kernel_fusion)
+
+add_executable(search_engine search/search_engine.cu)
+cuda_case_apply_defaults(search_engine)

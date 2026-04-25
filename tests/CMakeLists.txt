@@ -1,0 +1,7 @@
+add_executable(cuda_smoke_test smoke_test.cu)
+cuda_case_apply_defaults(cuda_smoke_test)
+add_test(NAME cuda_smoke_test COMMAND cuda_smoke_test)
+
+add_executable(test_framework_sanity test_framework_sanity.cu)
+cuda_case_apply_defaults(test_framework_sanity)
+add_test(NAME test_framework_sanity COMMAND test_framework_sanity)

@@ -1,0 +1,205 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - text: DeepSeek V4 API已上线
+      - link "大模型广场" [ref=e5] [cursor=pointer]:
+        - /url: https://autodl.art/large-model/market
+    - generic [ref=e6]:
+      - img "logo" [ref=e8] [cursor=pointer]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11] [cursor=pointer]: 算力市场
+          - generic [ref=e12] [cursor=pointer]: AI应用
+          - generic [ref=e13] [cursor=pointer]: AI服务器
+          - generic [ref=e14] [cursor=pointer]: 私有云
+          - generic [ref=e15] [cursor=pointer]: 帮助文档
+          - generic [ref=e16] [cursor=pointer]:
+            - text: 更多
+            - generic [ref=e17]: 
+        - generic [ref=e18]: 控制台
+      - generic [ref=e20] [cursor=pointer]:
+        - text: 炼丹师8272
+        - generic [ref=e21]: 
+    - generic [ref=e1055]:
+      - generic [ref=e1057]:
+        - menubar [ref=e1059]:
+          - menuitem "主页" [ref=e1060] [cursor=pointer]:
+            - generic [ref=e1061]: 
+            - text: 主页
+          - menuitem "容器实例" [ref=e1062] [cursor=pointer]:
+            - generic [ref=e1063]: 
+            - text: 容器实例
+          - menuitem "容器实例Pro" [ref=e1064] [cursor=pointer]:
+            - generic [ref=e1065]: 
+            - text: 容器实例Pro
+          - menuitem "文件存储" [ref=e1066] [cursor=pointer]:
+            - generic [ref=e1067]: 
+            - text: 文件存储
+          - menuitem "网盘" [ref=e1068] [cursor=pointer]:
+            - generic [ref=e1069]: 
+            - text: 网盘
+          - menuitem "镜像" [ref=e1070] [cursor=pointer]:
+            - generic [ref=e1071]: 
+            - text: 镜像
+          - menuitem "公开数据" [ref=e1072] [cursor=pointer]:
+            - generic [ref=e1073]: 
+            - text: 公开数据
+          - menuitem "费用 " [ref=e1074]:
+            - generic [ref=e1075] [cursor=pointer]:
+              - generic [ref=e1076]: 
+              - text: 费用
+              - generic [ref=e1077]: 
+          - menuitem "账号 " [ref=e1078]:
+            - generic [ref=e1079] [cursor=pointer]:
+              - generic [ref=e1080]: 
+              - text: 账号
+              - generic [ref=e1081]: 
+        - generic [ref=e1083] [cursor=pointer]: 
+      - generic [ref=e1084]:
+        - generic [ref=e1085]:
+          - generic [ref=e1086]:
+            - generic [ref=e1087]: 容器实例
+            - generic [ref=e1088]: 实例连续关机15天会释放实例，实例释放会导致数据清空且不可恢复，释放前实例在数据在。
+          - generic [ref=e1089]:
+            - button "订阅GPU通知" [ref=e1091] [cursor=pointer]:
+              - generic [ref=e1092]: 订阅GPU通知
+            - button "设置SSH免密登录" [ref=e1093] [cursor=pointer]:
+              - generic [ref=e1094]: 设置SSH免密登录
+            - generic [ref=e1096] [cursor=pointer]:
+              - generic [ref=e1097]: 
+              - text: 小程序管理实例
+        - generic [ref=e1098]:
+          - generic [ref=e1099]:
+            - generic [ref=e1100]:
+              - button "租用新实例" [ref=e1101] [cursor=pointer]:
+                - generic [ref=e1102]: 租用新实例
+              - button "调度创建实例" [ref=e1105] [cursor=pointer]:
+                - generic [ref=e1106]: 调度创建实例
+              - button "批量续费" [ref=e1107] [cursor=pointer]:
+                - generic [ref=e1108]: 批量续费
+              - button "" [ref=e1109] [cursor=pointer]:
+                - generic [ref=e1110]: 
+            - generic [ref=e1111]:
+              - generic [ref=e1114]:
+                - textbox "筛选标签/子账号" [ref=e1115] [cursor=pointer]
+                - generic [ref=e1117] [cursor=pointer]: 
+              - generic [ref=e1118]:
+                - textbox "搜索实例名称/ID" [ref=e1119]
+                - generic [ref=e1121]: 
+              - generic [ref=e1122] [cursor=pointer]: 
+          - generic [ref=e1124]:
+            - generic [ref=e1125]:
+              - generic [ref=e1127]:
+                - table [ref=e1129]:
+                  - rowgroup [ref=e1141]:
+                    - row "实例ID /名称 状态  规格详情 本地磁盘 健康状态 付费方式  释放时间/停机时间 SSH登录 快捷工具 操作" [ref=e1142]:
+                      - columnheader "实例ID /名称" [ref=e1143]:
+                        - generic [ref=e1144]: 实例ID /名称
+                      - columnheader "状态 " [ref=e1145]:
+                        - generic [ref=e1146]:
+                          - text: 状态
+                          - generic [ref=e1148] [cursor=pointer]: 
+                      - columnheader "规格详情" [ref=e1149]:
+                        - generic [ref=e1150]: 规格详情
+                      - columnheader "本地磁盘" [ref=e1151]:
+                        - generic [ref=e1152]: 本地磁盘
+                      - columnheader "健康状态" [ref=e1153]:
+                        - generic [ref=e1154]: 健康状态
+                      - columnheader "付费方式 " [ref=e1155]:
+                        - generic [ref=e1156]:
+                          - text: 付费方式
+                          - generic [ref=e1158] [cursor=pointer]: 
+                      - columnheader "释放时间/停机时间" [ref=e1159]:
+                        - generic [ref=e1160]:
+                          - text: 释放时间/停机时间
+                          - generic [ref=e1161]: 
+                      - columnheader "SSH登录" [ref=e1162]:
+                        - generic [ref=e1163]: SSH登录
+                      - columnheader "快捷工具" [ref=e1164]:
+                        - generic [ref=e1165]: 快捷工具
+                      - columnheader "操作" [ref=e1166]:
+                        - generic [ref=e1167]: 操作
+                - table [ref=e1169]:
+                  - rowgroup [ref=e1181]:
+                    - row "西北B区 / A24机 ebc6489f38-ddc0f1cb 设置名称 运行中 H800 * 1卡 查看详情 系统盘 0.17% 数据盘 0.00% 正常 按量计费 关机15天后释放 设置定时关机 登录指令 ssh******  密码 *********  JupyterLab AutoPanel 实例监控 自定义服务 关机 更多" [ref=e1273]:
+                      - cell "西北B区 / A24机 ebc6489f38-ddc0f1cb 设置名称" [ref=e1183]:
+                        - generic [ref=e1185]:
+                          - generic [ref=e1186]: 西北B区 / A24机
+                          - generic [ref=e1187] [cursor=pointer]: ebc6489f38-ddc0f1cb
+                          - button "设置名称" [ref=e1188] [cursor=pointer]:
+                            - generic [ref=e1189]: 设置名称
+                      - cell "运行中" [ref=e1190]:
+                        - generic [ref=e1194]: 运行中
+                      - cell "H800 * 1卡 查看详情" [ref=e1195]:
+                        - generic [ref=e1197]:
+                          - generic [ref=e1198]: H800 * 1卡
+                          - button "查看详情" [ref=e1199] [cursor=pointer]:
+                            - generic [ref=e1200]: 查看详情
+                      - cell "系统盘 0.17% 数据盘 0.00%" [ref=e1274]:
+                        - generic [ref=e1203]:
+                          - generic [ref=e1204]: 系统盘 0.17%
+                          - generic [ref=e1205]: 数据盘 0.00%
+                      - cell "正常" [ref=e1206]:
+                        - generic [ref=e1209]: 正常
+                      - cell "按量计费" [ref=e1210]:
+                        - generic [ref=e1214]: 按量计费
+                      - cell "关机15天后释放 设置定时关机" [ref=e1215]:
+                        - generic [ref=e1218]:
+                          - generic [ref=e1219]: 关机15天后释放
+                          - button "设置定时关机" [ref=e1220] [cursor=pointer]:
+                            - generic [ref=e1221]: 设置定时关机
+                      - cell "登录指令 ssh******  密码 ********* " [ref=e1222]:
+                        - generic [ref=e1225]:
+                          - generic [ref=e1226]: 登录指令
+                          - generic [ref=e1227]:
+                            - generic [ref=e1228]: ssh******
+                            - generic [ref=e1229] [cursor=pointer]: 
+                          - generic [ref=e1230]: 密码
+                          - generic [ref=e1231]:
+                            - generic [ref=e1232]: "*********"
+                            - generic [ref=e1233] [cursor=pointer]: 
+                      - cell "JupyterLab AutoPanel 实例监控 自定义服务" [ref=e1234]:
+                        - generic [ref=e1237]:
+                          - button "JupyterLab" [ref=e1238] [cursor=pointer]:
+                            - generic [ref=e1239]: JupyterLab
+                          - button "AutoPanel" [ref=e1240] [cursor=pointer]:
+                            - generic [ref=e1241]: AutoPanel
+                          - button "实例监控" [ref=e1242] [cursor=pointer]:
+                            - generic [ref=e1243]: 实例监控
+                          - button "自定义服务" [ref=e1244] [cursor=pointer]:
+                            - generic [ref=e1245]: 自定义服务
+                      - cell "关机 更多" [ref=e1246]:
+                        - generic [ref=e1248]:
+                          - button "关机" [ref=e1249] [cursor=pointer]:
+                            - generic [ref=e1250]: 关机
+                          - button "更多" [ref=e1252] [cursor=pointer]:
+                            - generic [ref=e1253]: 更多
+              - generic "pagination" [ref=e1255]:
+                - generic [ref=e1256]: 共 1 条
+                - button "" [disabled] [ref=e1257]:
+                  - generic [ref=e1258]: 
+                - list [ref=e1259]:
+                  - listitem [ref=e1260]: "1"
+                - button "" [disabled] [ref=e1261]:
+                  - generic [ref=e1262]: 
+                - generic [ref=e1266]:
+                  - textbox "请选择" [ref=e1267] [cursor=pointer]: 10条/页
+                  - generic [ref=e1269] [cursor=pointer]: 
+                - generic [ref=e1270]:
+                  - text: 前往
+                  - spinbutton [ref=e1272]: "1"
+                  - text: 页
+            - text:         
+      - text:     
+  - link:
+    - /url: /docs/
+  - link:
+    - /url: /home
+  - link:
+    - /url: /register
+  - link:
+    - /url: /login
+  - text:                                                   
+  - alert [ref=e1278]:
+    - generic [ref=e1279]: 
+    - paragraph [ref=e1280]: 复制成功
